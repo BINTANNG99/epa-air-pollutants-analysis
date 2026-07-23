@@ -1,0 +1,31 @@
+# Dataset
+data/
+*.csv
+*.xlsx
+*.parquet
+*.zip
+
+# Output analisis
+outputs/
+figures/
+*.png
+*.jpg
+*.html
+
+# Jupyter dan Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log dan file sementara
+*.log
+*.tmp
