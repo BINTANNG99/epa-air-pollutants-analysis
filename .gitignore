@@ -1,0 +1,21 @@
+# Dataset
+*.csv
+*.xlsx
+*.xls
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Output
+output/
+*.html
+
+# Sistem dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+
