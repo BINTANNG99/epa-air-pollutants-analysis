@@ -1,0 +1,22 @@
+# Dataset dan keluaran analisis
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.html
+
+# Jupyter dan Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Lingkungan virtual
+.venv/
+venv/
+env/
+
+# Editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
