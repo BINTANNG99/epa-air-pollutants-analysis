@@ -1,10 +1,10 @@
 # Comprehensive Spatiotemporal Analysis and Multidimensional Visualization of US Air Quality
 
-Analisis kualitas udara Amerika Serikat menggunakan data ringkasan harian EPA Hazardous Air Pollutants (HAP) periode 1990–2017. Notebook mencakup pembersihan data, eksplorasi tren waktu, korelasi polutan, visualisasi 3D, dan pemetaan interaktif dengan Folium.
+Analisis kualitas udara Amerika Serikat menggunakan data ringkasan harian EPA Hazardous Air Pollutants (HAP) periode 1990-2017. Notebook mencakup pembersihan data, eksplorasi tren waktu, korelasi polutan, visualisasi 3D, dan pemetaan interaktif dengan Folium.
 
 ## Status
 
-**FINISHED** — fungsi utama dan visualisasi telah selesai. Pemeriksaan akhir serta pembersihan komentar masih disarankan sebelum dinyatakan **FINAL**.
+**FINISHED**: fungsi utama dan visualisasi telah selesai. Pemeriksaan akhir serta pembersihan komentar masih disarankan sebelum dinyatakan **FINAL**.
 
 ## Versi proyek
 
@@ -23,4 +23,4 @@ Proyek ini merupakan **versi ke-4** dari [EPA-HAP-Analysis](https://github.com/B
 
 ## Data
 
-Dataset tidak disertakan dalam repositori dan tetap mengikuti lisensi serta ketentuan dari penyedia data. File CSV, TSV, Excel, dan keluaran HTML diabaikan oleh Git.
+Dataset tidak disertakan dalam repositori dan tetap mengikuti lisensi dan ketentuan dari penyedia data.
