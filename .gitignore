@@ -1,0 +1,27 @@
+# Dataset
+data/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+
+# Output visualisasi
+*.html
+outputs/
+
+# Jupyter dan Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Editor dan sistem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
