@@ -1,4 +1,4 @@
-# Spatiotemporal Analysis and Multidimensional Visualization of EPA Hazardous Air Pollutants (1990–2017)
+# Spatiotemporal Analysis and Multidimensional Visualization of EPA Hazardous Air Pollutants (1990-2017)
 
 Analisis eksploratif data *Hazardous Air Pollutants* (HAP) EPA di Amerika Serikat. Proyek mencakup pembersihan data, tren waktu, korelasi, visualisasi multidimensi, dan pemetaan geografis interaktif.
 
