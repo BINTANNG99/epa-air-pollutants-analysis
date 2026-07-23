@@ -1,0 +1,52 @@
+# Dataset dan data lokal
+data/
+datasets/
+*.csv
+*.csv.gz
+*.parquet
+*.feather
+
+# Output visualisasi
+outputs/
+figures/
+*.html
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cache dan build
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Konfigurasi lokal
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
