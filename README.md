@@ -1,4 +1,4 @@
-# Analisis Spasiotemporal Hazardous Air Pollutants EPA di Amerika Serikat (1990–2017)
+# Analisis Spasiotemporal Hazardous Air Pollutants EPA di Amerika Serikat (1990-2017)
 
 Exploratory Data Analysis (EDA) terhadap data *Hazardous Air Pollutants* (HAP) EPA di Amerika Serikat. Analisis mencakup pembersihan data, tren tahunan, distribusi konsentrasi, korelasi, visualisasi interaktif, dan pemetaan geografis.
 
