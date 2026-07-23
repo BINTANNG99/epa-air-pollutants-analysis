@@ -12,7 +12,7 @@ Alur pengambilan data, pembersihan, analisis, dan visualisasi telah tersedia. No
 
 Repositori ini merupakan **versi 2 dari [EPA-HAP-Analysis](https://github.com/BINTANNG99/EPA-HAP-Analysis)**.
 
-Pada akun yang sama juga terdapat [air-pollutants-analysis](https://github.com/BINTANNG99/air-pollutants-analysis) dengan topik yang beririsan. Saat diperiksa, kedua repositori tersebut belum memiliki file yang dapat dibandingkan, sehingga kesamaan kode belum dapat dipastikan.
+Pada akun yang sama juga terdapat [air-pollutants-analysis](https://github.com/BINTANNG99/air-pollutants-analysis) dengan topik yang beririsan.
 
 ## Fitur
 
