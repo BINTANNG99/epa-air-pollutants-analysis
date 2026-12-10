@@ -56,3 +56,13 @@ jupyter notebook pollutant_analysis.ipynb
 Dataset bukan milik pembuat kode. Hak dan ketentuan penggunaannya mengikuti sumber asli.
 
 Repositori ini tidak menyertakan file LICENSE. Tanpa lisensi, kode tetap dilindungi hak cipta dan tidak otomatis memberikan izin penggunaan ulang kepada pihak lain.
+
+## Merged experiments
+
+Related experiments from earlier repositories were consolidated here. Each is preserved with its full commit history on its own branch:
+
+- [`merged/air-pollutants-analysis`](https://github.com/BINTANNG99/epa-air-pollutants-analysis/tree/merged/air-pollutants-analysis), formerly `BINTANNG99/air-pollutants-analysis`
+- [`merged/air-quality-analysis`](https://github.com/BINTANNG99/epa-air-pollutants-analysis/tree/merged/air-quality-analysis), formerly `BINTANNG99/air-quality-analysis`
+- [`merged/epa-air-pollution-analysis`](https://github.com/BINTANNG99/epa-air-pollutants-analysis/tree/merged/epa-air-pollution-analysis), formerly `BINTANNG99/epa-air-pollution-analysis`
+- [`merged/EPA-HAP-Analysis`](https://github.com/BINTANNG99/epa-air-pollutants-analysis/tree/merged/EPA-HAP-Analysis), formerly `BINTANNG99/EPA-HAP-Analysis`
+- [`merged/epa-hap-analysis-v2`](https://github.com/BINTANNG99/epa-air-pollutants-analysis/tree/merged/epa-hap-analysis-v2), formerly `BINTANNG99/epa-hap-analysis-v2`
